@@ -1,0 +1,8 @@
+[
+  {"code": "DEBUG", "name": "Debug Mode", "category": "development", "priority": 5},
+  {"code": "DEFAULT", "name": "Default Configuration", "category": "system", "priority": 3},
+  {"code": "G1_S", "name": "G1 Garbage Collector - Survivor", "category": "jvm", "priority": 2},
+  {"code": "GROOVY", "name": "Groovy Script Engine", "category": "scripting", "priority": 4},
+  {"code": "Init", "name": "Initialization Phase", "category": "lifecycle", "priority": 1},
+  {"code": "SYS", "name": "System Operations", "category": "system", "priority": 2}
+]
